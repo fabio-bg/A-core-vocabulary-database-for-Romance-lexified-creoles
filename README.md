@@ -4,6 +4,34 @@ Welcome to this open-access comparative database containing over 6500 basic lexe
 # Contents:
 Besides the database file (Comparative database - Swadesh Lists.csv), we provide the supplementary materials for the thesis "A core vocabulary database for Romance lexified creoles (and what we can do with it)" (Granja 2026; https://studenttheses.uu.nl/items/75140c08-5e2d-4c44-b3af-2d7e3ff8e843). They are contained in the folders "Nexus files" and ".csv files".
 
+# Browsing the database locally:
+The database is also available as a [CLDF](https://cldf.clld.org) Wordlist (folder `cldf/`), with a small web viewer in the style of the [CLLD](https://clld.org) apps (folder `web/`). The viewer has a map of the languages, a page for every language, concept and source, and a searchable table of all words.
+
+**Open the viewer** (needs Python 3 and an internet connection for the map and fonts):
+
+```bash
+python3 -m http.server 8000 --directory web
+```
+
+Then open http://localhost:8000 in your browser.
+
+**Rebuild after editing the CSV files.** The CLDF data and the viewer are generated from `Comparative database - Swadesh Lists.csv`, `Coordinates.csv` and `Bibliography.csv`:
+
+```bash
+python3 -m venv .venv
+.venv/bin/pip install -r requirements.txt
+rm -rf cldf
+.venv/bin/python scripts/build_cldf.py
+.venv/bin/cldf validate cldf/Wordlist-metadata.json
+.venv/bin/python scripts/export_web.py
+```
+
+Contents:
+- `cldf/`: languages, concepts, forms and sources (BibTeX) as a CLDF Wordlist.
+- `scripts/build_cldf.py`: converts the CSV files into CLDF. Lexifier and region groupings for each language are set at the top of this script.
+- `scripts/export_web.py`: writes `web/data.json` from the CLDF data.
+- `web/`: the viewer (`index.html`), its data and a world map outline (Natural Earth, via world-atlas).
+
 # How to cite:
 **The database:** Granja, Fábio Barcellos. 2026. A core vocabulary database for Romance lexified creoles (v. 1.0). https://doi.org/10.5281/zenodo.21010342
 
