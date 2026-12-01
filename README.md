@@ -11,4 +11,5 @@ Besides the database file (Comparative database - Swadesh Lists.csv), we provide
 
 # Latest updates:
 01/12/2026. Added "Coordinates.csv" file, containing the locations where the sample languages are spoken
+
 24/09/2026. Increased sample size for Réunionese (144 → 194), Guinea-Bissau Creole (195-198) and Santo Antão Cape Verdean (201 → 203)
