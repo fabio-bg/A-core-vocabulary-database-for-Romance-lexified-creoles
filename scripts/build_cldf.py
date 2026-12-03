@@ -60,9 +60,17 @@ sources, src_label, src_citation, src_langs = [], {}, {}, {}
 for r in csv.DictReader(open(SRC / "Bibliography.csv", encoding="utf-8")):
     label = r["Author"].strip()
     sid = slug(label)
-    bib = re.sub(r"^(\s*@\w+\{)[^,]+,", lambda m: m.group(1) + sid + ",", r["Bibtex"].strip(), count=1)
-    src = Source.from_bibtex(bib, lowercase=True)
-    src["citation"] = re.sub(r"\s+", " ", r["Source"]).strip()
+    citation = re.sub(r"\s+", " ", r["Source"]).strip()
+    if r["Bibtex"].strip():
+        bib = re.sub(r"^(\s*@\w+\{)[^,]+,", lambda m: m.group(1) + sid + ",", r["Bibtex"].strip(), count=1)
+        src = Source.from_bibtex(bib, lowercase=True)
+    else:
+        # No BibTeX given: keep the plain citation, and pull author/year/title out of it where it has
+        # the usual "Author. Year. Title." shape.
+        m = re.match(r"^(.+?)\.\s*(\d{4})\.\s*(.+?)\.(?:\s|$)", citation)
+        fields = dict(author=m.group(1), year=m.group(2), title=m.group(3)) if m else dict(title=citation)
+        src = Source("misc", sid, **fields)
+    src["citation"] = citation
     src["label"] = label
     sources.append(src)
     src_label[re.sub(r"\s", "", label)] = sid
@@ -73,9 +81,14 @@ rows = list(csv.reader(open(SRC / "Comparative database - Swadesh Lists.csv", en
 header = rows[0]
 body = [r for r in rows[1:] if r[0].strip() and r[0].strip() != "Total"]
 
+glottocodes = {r["Language"].strip(): r["Glottocode"].strip() or None
+               for r in csv.DictReader(open(SRC / "Glottocodes.csv", encoding="utf-8"))}
+glottocodes.update({"Portuguese": "port1283", "Spanish": "stan1288", "French": "stan1290"})
+
 languages = []
 for name in ["Portuguese", "Spanish", "French"]:
     languages.append(dict(ID=idslug(name), Name=name, Latitude=None, Longitude=None,
+                          Glottocode=glottocodes[name],
                           Lexifier=name, Region="Lexifier", Is_Lexifier=True))
 lang_cols = []
 for i in range(5, len(header), 2):
@@ -83,7 +96,7 @@ for i in range(5, len(header), 2):
     lat, lon = coords[name]
     lid = idslug(name)
     languages.append(dict(ID=lid, Name=name, Latitude=lat, Longitude=lon,
-                          Lexifier=LEX[name], Region=REGION[name], Is_Lexifier=False))
+                          Glottocode=glottocodes[name], Lexifier=LEX[name], Region=REGION[name], Is_Lexifier=False))
     lang_cols.append((i, lid))
 lex_cols = [(2, "portuguese"), (3, "spanish"), (4, "french")]
 

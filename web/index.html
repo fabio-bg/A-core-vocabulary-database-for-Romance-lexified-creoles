@@ -212,6 +212,9 @@ async function load() {
   }
   DB = d;
   LAND = topojson.feature(land, land.objects.land);
+  // Drop Antarctica: its outline runs to the pole, which Web Mercator cannot draw (it leaves stripes).
+  for (const f of LAND.features || [LAND]) if (f.geometry.type === "MultiPolygon")
+    f.geometry.coordinates = f.geometry.coordinates.filter(poly => Math.min(...poly[0].map(c => c[1])) > -60);
 }
 
 /* ---------- map ---------- */
@@ -361,6 +364,7 @@ function viewLanguages() {
       { key: "name", label: "Name", val: r => r.name, html: r => `${dot(r.lexifier)} ${langLink(r)}` },
       { key: "lex", label: "Lexifier", val: r => r.lexifier },
       { key: "region", label: "Region", val: r => r.region, sv: r => (r.lexi ? "~" : "") + r.region + r.name },
+      { key: "glotto", label: "Glottocode", val: r => r.glottocode, html: r => r.glottocode ? `<a class="num" href="https://glottolog.org/resource/languoid/id/${esc(r.glottocode)}" target="_blank" rel="noopener">${esc(r.glottocode)}</a>` : "" },
       { key: "coord", label: "Coordinates", val: coord, sort: false, text: false, html: r => `<span class="num muted">${coord(r)}</span>` },
       { key: "n", label: "Forms", n: true, val: r => r.n, text: false },
     ],
@@ -382,6 +386,7 @@ function viewLanguage(id) {
         <dl class="facts">
           <dt>Lexifier</dt><dd>${dot(l.lexifier)} ${esc(l.lexifier)}</dd>
           <dt>Region</dt><dd>${esc(l.region)}</dd>
+          ${l.glottocode ? `<dt>Glottocode</dt><dd><a href="https://glottolog.org/resource/languoid/id/${esc(l.glottocode)}" target="_blank" rel="noopener">${esc(l.glottocode)}</a></dd>` : ""}
           ${l.lat != null ? `<dt>Latitude</dt><dd class="num">${l.lat.toFixed(4)}</dd><dt>Longitude</dt><dd class="num">${l.lon.toFixed(4)}</dd>` : ""}
           <dt>Concepts</dt><dd class="num">${l.n} of ${DB.parameters.length}</dd>
           ${srcs.length ? `<dt>Sources</dt><dd>${srcs.map(s => srcLink(s.id)).join("<br>")}</dd>` : ""}

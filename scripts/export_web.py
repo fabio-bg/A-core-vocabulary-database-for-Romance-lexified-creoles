@@ -5,7 +5,7 @@ ds = Dataset.from_metadata(ROOT / "cldf" / "Wordlist-metadata.json")
 h = lambda s: s.replace("_", "-")
 langs = [dict(id=h(r["ID"]), name=r["Name"], lat=r["Latitude"] and float(r["Latitude"]),
               lon=r["Longitude"] and float(r["Longitude"]), lexifier=r["Lexifier"], region=r["Region"],
-              lexi=r["Is_Lexifier"]) for r in ds["LanguageTable"]]
+              lexi=r["Is_Lexifier"], glottocode=r["Glottocode"] or "") for r in ds["LanguageTable"]]
 params = [dict(id=h(r["ID"]), name=r["Name"], cls=r["Semantic_Class"] or "") for r in ds["ParameterTable"]]
 forms = [[h(r["Language_ID"]), h(r["Parameter_ID"]), r["Form"], r["Value"], r["Comment"] or "",
           (r["Source"] or [""])[0]] for r in ds["FormTable"]]
