@@ -1,0 +1,208 @@
+ID,Name,Description,ColumnSpec,Semantic_Class
+all,all,,,quant
+and,and,,,conj
+animal,animal,,,animal
+ashes,ashes,,,environment
+at,at,,,location
+back,back,,,body part
+bad,bad,,,adjective
+bark,bark,,,environment
+because,because,,,conj
+belly,belly,,,body part
+big,big,,,adjective
+bird,bird,,,animal
+bite,bite,,,body verb
+black,black,,,colour
+blood,blood,,,animal product
+blow,blow,,,body verb
+bone,bone,,,animal product
+breast,breast,,,body part
+breathe,breathe,,,body verb
+burn,burn,,,environment
+child,child,,,human
+cloud,cloud,,,environment
+cold,cold,,,adjective
+come,come,,,motion
+correct,correct,,,adjective
+count,count,,,misc verb
+cut,cut,,,impact
+day,day,,,time
+die,die,,,body verb
+dig,dig,,,impact
+dirty,dirty,,,adjective
+dog,dog,,,animal
+drink,drink,,,body part
+dry,dry,,,adjective
+dull,dull,,,adjective
+dust,dust,,,environment
+ear,ear,,,body part
+earth,earth,,,environment
+eat,eat,,,body verb
+egg,egg,,,animal product
+eye,eye,,,body part
+fall,fall,,,motion
+far,far,,,adjective
+fat,fat,,,animal product
+father,father,,,human
+fear,fear,,,perception verb
+feather,feather,,,animal product
+few,few,,,quant
+fight,fight,,,impact
+fingernail,fingernail,,,body part
+fire,fire,,,environment
+fish,fish,,,animal
+five,five,,,quant
+float,float,,,motion
+flow,flow,,,motion
+flower,flower,,,environment
+fly_v,fly (v.),,,motion
+fog,fog,,,environment
+foot,foot,,,body part
+forest,forest,,,environment
+four,four,,,quant
+freeze,freeze,,,environment
+fruit,fruit,,,environment
+full,full,,,adjective
+give,give,,,transfer
+good,good,,,adjective
+grass,grass,,,environment
+green,green,,,colour
+guts,guts,,,body part
+hair,hair,,,body part
+hand,hand,,,body part
+he_she,he/she,,,pro
+head,head,,,body part
+hear,hear,,,perception verb
+heart,heart,,,body part
+heavy,heavy,,,adjective
+here,here,,,pro
+hit,hit,,,impact
+hold,hold,,,transfer
+horn,horn,,,animal product
+how,how,,,pro
+hunt,hunt,,,impact
+husband,husband,,,human
+i,I,,,pro
+ice,ice,,,environment
+if,if,,,conj
+in,in,,,location
+kill,kill,,,impact
+knee,knee,,,body part
+know,know,,,perception verb
+lake,lake,,,environment
+laugh,laugh,,,body verb
+leaf,leaf,,,environment
+left,left,,,adjective
+leg,leg,,,body part
+lie,lie,,,motion
+live,live,,,body verb
+liver,liver,,,body part
+long,long,,,adjective
+louse,louse,,,animal
+man_adult_male,man (adult male),,,human
+man_human_being,man (human being),,,human
+many,many,,,quant
+meat,meat,,,animal product
+moon,moon,,,environment
+mother,mother,,,human
+mountain,mountain,,,environment
+mouth,mouth,,,body part
+name,name,,,human
+narrow,narrow,,,adjective
+near,near,,,adjective
+neck,neck,,,body part
+new,new,,,adjective
+night,night,,,time
+nose,nose,,,body part
+not,not,,,quant
+old,old,,,adjective
+one,one,,,quant
+other,other,,,quant
+play,play,,,human verb
+pull,pull,,,transfer
+push,push,,,transfer
+rain,rain,,,environment
+red,red,,,colour
+right,right,,,adjective
+river,river,,,environment
+road,road,,,environment
+root,root,,,environment
+rope,rope,,,tool
+rotten,rotten,,,adjective
+round,round,,,adjective
+rub,rub,,,transfer
+salt,salt,,,environment
+sand,sand,,,environment
+say,say,,,perception verb
+scratch,scratch,,,impact
+sea,sea,,,environment
+see,see,,,perception verb
+seed,seed,,,environment
+sew,sew,,,misc verb
+sharp,sharp,,,adjective
+short,short,,,adjective
+sing,sing,,,human verb
+sit,sit,,,motion
+skin,skin,,,animal product
+sky,sky,,,environment
+sleep,sleep,,,perception verb
+small,small,,,adjective
+smell,smell,,,perception verb
+smoke,smoke,,,environment
+smooth,smooth,,,adjective
+snake,snake,,,animal
+snow,snow,,,environment
+some,some,,,quant
+spit,spit,,,body verb
+split,split,,,impact
+squeeze,squeeze,,,transfer
+stab,stab,,,impact
+stand,stand,,,motion
+star,star,,,environment
+stick,stick,,,environment
+stone,stone,,,environment
+straight,straight,,,adjective
+suck,suck,,,body verb
+sun,sun,,,environment
+swell,swell,,,human verb
+swim,swim,,,motion
+tail,tail,,,animal product
+that,that,,,pro
+there,there,,,pro
+they,they,,,pro
+thick,thick,,,adjective
+thin,thin,,,adjective
+think,think,,,perception verb
+this,this,,,pro
+three,three,,,quant
+throw,throw,,,transfer
+tie,tie,,,transfer
+tongue,tongue,,,body part
+tooth,tooth,,,body part
+tree,tree,,,environment
+turn,turn,,,motion
+two,two,,,quant
+vomit,vomit,,,body verb
+walk,walk,,,motion
+warm,warm,,,adjective
+wash,wash,,,transfer
+water,water,,,environment
+we,we,,,pro
+wet,wet,,,adjective
+what,what,,,pro
+when,when,,,pro
+where,where,,,pro
+white,white,,,colour
+who,who,,,pro
+wide,wide,,,adjective
+wife,wife,,,human
+wind,wind,,,environment
+wing,wing,,,body part
+wipe,wipe,,,transfer
+with,with,,,conj
+woman,woman,,,human
+worm,worm,,,animal
+year,year,,,time
+yellow,yellow,,,colour
+you_plural,you (plural),,,pro
+you_singular,you (singular),,,pro

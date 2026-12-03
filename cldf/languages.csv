@@ -1,0 +1,38 @@
+ID,Name,Macroarea,Latitude,Longitude,Glottocode,ISO639P3code,Lexifier,Region,Is_Lexifier
+portuguese,Portuguese,,,,port1283,,Portuguese,Lexifier,true
+spanish,Spanish,,,,stan1288,,Spanish,Lexifier,true
+french,French,,,,stan1290,,French,Lexifier,true
+korlai,Korlai,,18.53583,72.90806,korl1238,,Portuguese,South Asia,false
+daman,Daman,,20.41688,72.83828,dama1278,,Portuguese,South Asia,false
+diu,Diu,,20.71583,70.98583,dama1278,,Portuguese,South Asia,false
+sri_lanka_pt,Sri Lanka PT,,7.71667,81.7,mala1544,,Portuguese,South Asia,false
+kannur,Kannur,,11.8745,75.37039,mala1544,,Portuguese,South Asia,false
+malacca,Malacca,,2.19444,102.24861,mala1533,,Portuguese,Southeast & East Asia,false
+macau,Macau,,22.19,113.53806,maca1264,,Portuguese,Southeast & East Asia,false
+tugu_batavia,Tugu/Batavia,,-6.18333,106.83333,mala1533,,Portuguese,Southeast & East Asia,false
+santiago_cv,Santiago CV,,15.06667,-23.63333,sota1243,,Portuguese,Upper Guinea,false
+santo_antao_cv,Santo Antão CV,,17.07,-25.171,barl1241,,Portuguese,Upper Guinea,false
+sao_vicente_cv,São Vicente CV,,16.85,-24.96667,barl1241,,Portuguese,Upper Guinea,false
+fogo_cv,Fogo CV,,14.95,-24.3425,sota1243,,Portuguese,Upper Guinea,false
+brava_cv,Brava CV,,14.86667,-24.7,sota1243,,Portuguese,Upper Guinea,false
+santome,Santome,,0.3375,6.72833,saot1239,,Portuguese,Gulf of Guinea,false
+fa_d_ambo,Fá d'Ambô,,-1.435,5.6375,fada1250,,Portuguese,Gulf of Guinea,false
+principense,Principense,,1.61667,7.4,prin1242,,Portuguese,Gulf of Guinea,false
+angolar,Angolar,,0.13333,6.65,ango1258,,Portuguese,Gulf of Guinea,false
+guinea_bissau,Guinea Bissau,,11.86667,-15.6,biss1249,,Portuguese,Upper Guinea,false
+casamancese,Casamancese,,12.56194,-16.28389,cach1242,,Portuguese,Upper Guinea,false
+papiamentu,Papiamentu,,12.105,-68.935,papi1253,,Portuguese/Spanish,Caribbean & Americas,false
+palenquero,Palenquero,,10.10342,-75.19911,pale1260,,Spanish,Caribbean & Americas,false
+cavite_chabacano,Cavite Chabacano,,14.48333,120.9,cavi1254,,Spanish,Philippines,false
+ternate_chabacano,Ternate Chabacano,,14.28333,120.71667,tern1248,,Spanish,Philippines,false
+zamboanga_chabacano,Zamboanga Chabacano,,6.90417,122.07611,zamb1243,,Spanish,Philippines,false
+karipuna,Karipuna,,3.99847,-51.72623,kari1318,,French,Caribbean & Americas,false
+guianese,Guianese,,4.93722,-52.32611,guia1246,,French,Caribbean & Americas,false
+louisiana,Louisiana,,29.97611,-90.07833,loui1240,,French,Caribbean & Americas,false
+haitian,Haitian,,18.53639,-72.34639,hait1244,,French,Caribbean & Americas,false
+guadeloupean,Guadeloupean,,16.25,-61.5,guad1243,,French,Caribbean & Americas,false
+martinican,Martinican,,14.65,-61.015,mart1259,,French,Caribbean & Americas,false
+saint_lucian,Saint Lucian,,13.88333,-60.96667,sain1246,,French,Caribbean & Americas,false
+mauritian,Mauritian,,-20.2,57.5,mori1278,,French,Indian Ocean,false
+reunionese,Réunionese,,-21.11444,55.5325,reun1238,,French,Indian Ocean,false
+seychellois,Seychellois,,-4.61667,55.45,sese1246,,French,Indian Ocean,false
