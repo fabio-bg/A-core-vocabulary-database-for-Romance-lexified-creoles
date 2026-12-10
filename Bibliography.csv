@@ -50,7 +50,7 @@ address = {Erlangen},
 pages = {183--250},
 isbn = {9789519040721},
 year = {2014},
-}",Santo Antão CV
+}",Santo Antão Cape Verdean
 Baptista2019,"Baptista, Marlyse. 2019. Variation in creole languages: Insights from a Swadesh list. Journal of Ibero-Romance Creoles 91. 251–277. http://www.acblpe.com/revista/volume-9-2019/
 variation-in-creole-languages-insights-from-a-swadesh-list.
 ","@article{Baptista19,
@@ -63,7 +63,7 @@ variation-in-creole-languages-insights-from-a-swadesh-list.
     journal = {Journal of Ibero-Romance Creoles},
     issn = {2184-5360},
     URL = {http://www.acblpe.com/revista/volume-9-2019/variation-in-creole-languages-insights-from-a-swadesh-list}
-}","Santiago CV, Santo Antão CV, São Vicente CV, Fogo CV, Brava CV"
+}","Santiago Cape Verdean, Santo Antão Cape Verdean, São Vicente Cape Verdean, Fogo Cape Verdean, Brava Cape Verdean"
 Barbotin&Tourenux2000,"Tourneux, Henry & Maurice Barbotin. 2011. Dictionnaire pratique du créole de
 guadeloupe Marie-Galante. Editions-Diffusion Karthala.","@book{TourneuxBarbotin2011,
   title     = {Dictionnaire pratique du cr{\'e}ole de Guadeloupe
@@ -234,14 +234,16 @@ Estrada2005,"Estrada, Solmery C. 2005. Diccionario de la lengua afro palenquera-
   year      =  {2005}
 }",Palenquero
 FernandesBaxter2001,"Fernandes, Miguel Senna & Alan Norman Baxter. 2004. Maquista chapado: vocabulary and expressions in Macao’s Portuguese Creole. Macao: Instituto cultural
-do governo da R.A.E. de Macau.","@book{FernandesBaxter2004,
+do governo da R.A.E. de Macau.
+","@book{FernandesBaxter2004,
   title     = {Maquista chapado : vocabulary and expressions in {M}acao's {P}ortuguese {C}reole},
   author    = {Fernandes, Miguel Senna and Baxter, Alan Norman},
   publisher = {Instituto cultural do governo da R.A.E. de Macau},
   address = {Macao},
   year      =  {2004}
 }",Macau
-Frank2001,"Frank, David B. 2001. Kwéyòl dictionary. SIL International.","@book{Frank2001,
+Frank2001,"Frank, David B. 2001. Kwéyòl dictionary. SIL International.
+","@book{Frank2001,
   title     = {Kwéyòl dictionary},
   author    = {Frank, David B},
   publisher = {SIL International},
@@ -303,7 +305,8 @@ wiktionary.org/wiki/Appendix:Papiamento_Swadesh_list.","@online{PapiamentoSwades
   year = {2018},
   url = {https://en.wiktionary.org/wiki/Appendix:Papiamento_Swadesh_list}
 }",Papiamentu
-Maurer2011,"Maurer, Philippe. 2011. The former Portuguese Creole of Batavia and Tugu (Indonesia). London: Battlebridge Publications.","@book{MaurerTugu,
+Maurer2011,"Maurer, Philippe. 2011. The former Portuguese Creole of Batavia and Tugu (Indonesia). London: Battlebridge Publications.
+","@book{MaurerTugu,
   title     = {The former {P}ortuguese {C}reole of {B}atavia and {T}ugu ({I}ndonesia)},
   author    = {Maurer, Philippe},
   publisher = {Battlebridge Publications},
@@ -330,7 +333,8 @@ org/vocabulary/7.","@incollection{SeychellesWOLD,
   year      = {2009}
 }",Seychellois
 Mondesir1992,"Mondesir, Jones E. 1992. Dictionary of St. Lucian Creole. Berlin/New York:
-Mouton de Gruyter.","@book{Mondesir1992,
+Mouton de Gruyter.
+","@book{Mondesir1992,
   title     = {Dictionary of {S}t. {L}ucian {C}reole},
   author    = {Mondesir, Jones E.},
   publisher = {Mouton de Gruyter},
@@ -390,15 +394,17 @@ doi = {doi:10.1515/9783110960228.117},
 isbn = {9783110960228},
 year = {2002}
 }",Palenquero
-Quint1998,"Quint, Nicolas. 1998. Dictionnaire créole de Santiago-français. Verbalis.","@book{Quint1998,
+Quint1998,"Quint, Nicolas. 1998. Dictionnaire créole de Santiago-français. Verbalis.
+","@book{Quint1998,
   title     = {Dictionnaire Créole De {S}antiago-français},
   author    = {Quint, Nicolas},
   publisher = {Verbalis},
   year      =  {1998}
-}",Santiago CV
-Quint1999,"Quint, Nicolas. 1999. Dictionnaire cap-verdien - français. L'Harmattan.",,Maio CV
+}",Santiago Cape Verdean
+Quint1999,"Quint, Nicolas. 1999. Dictionnaire cap-verdien - français. L'Harmattan.",,Maio Cape Verdean
 Quint2000,"Quint, Nicolas. 2000. Le Cap-verdien: Origines et devenir d’une langue métisse.
-Paris: L’Harmattan.","@book{Quint2000,
+Paris: L’Harmattan.
+","@book{Quint2000,
   author = {Quint, Nicolas},
   year = {2000},
   title = {Le {Cap-verdien}: Origines et Devenir d’une Langue Métisse},
@@ -406,7 +412,7 @@ Paris: L’Harmattan.","@book{Quint2000,
   language = {fr},
   address = {Paris}
 }",Papiamentu
-Quint2026,"Field notes on Santo Antão Cape Verdean. Draft, used with author’s permission.",,Santo Antão CV
+Quint2026,"Field notes on Santo Antão Cape Verdean. Draft, used with author’s permission.",,Santo Antão Cape Verdean
 Schwegler1996,"Schwegler, Armin. 1996. ""Chi ma nkongo”: lengua y rito ancestrales en el Palenque
 de San Basilio (Colombia). Frankfurt/Madrid: Vervuert/Bibliotheca IberoAmericana.","@book{Schwegler1996,
   title     = {""Chi ma nkongo"": lengua y rito ancestrales en El {P}alenque de {S}an {B}asilio ({C}olombia)},
@@ -461,7 +467,8 @@ Ana Fernandes, Guendalina Gianfranchi, M. Júnior, Elaine Borges, L. Martins,
 Vitor Zardo, Maria Lima, Ronaldo Mendes & Luís Trigo. 2024. Guinelex:
 Lexicon and phonology of the languages of Guinea-Bissau. porto: CLUP-Centro
 de Linguística da Universidade do Porto. https://github.com/Portophon/
-GuineLex.","@misc{GuineLex,
+GuineLex.
+","@misc{GuineLex,
   author       = {Silva, Carlos and Afonso, Ana and Machado, Sara and Cunha, Stephanie and Marques, Tiago and Fernandes, Ana and Gianfranchi, Guendalina and Júnior, M. and Borges, Elaine and Martins, L. and Zardo, Vitor and Lima, Maria and Mendes, Ronaldo and Trigo, Luís},
   title        = {GuineLex: Lexicon and phonology of the languages of Guinea-Bissau. Porto: CLUP-Centro de Linguística da Universidade do Porto},
   year         = {2024},
@@ -555,17 +562,18 @@ de Coimbra Ph.D. dissertation.","@phdthesis{Swolkien2015,
     year = {2015},
     school = {Universidade de Coimbra},
     type = {{Ph.D.} dissertation}
-}",São Vicente CV
+}",São Vicente Cape Verdean
 Tavares2020,"Moreira, Ana Karina Tavares. 2012. Documentation et description grammaticale
 et lexicale du créole afro-portugais de l’île de fogo (république du Cap-Vert, Afrique
-de l’Ouest): Institut National des Langues et Civilisations Orientales [Ph.D. dissertation]. https://theses.fr/2020INAL0028.","@phdthesis{Tavares2020,
+de l’Ouest): Institut National des Langues et Civilisations Orientales [Ph.D. dissertation]. https://theses.fr/2020INAL0028.
+","@phdthesis{Tavares2020,
     url = {https://theses.fr/2020INAL0028},
     title = {Documentation et description grammaticale et lexicale du créole afro-portugais de l’île de Fogo (République du Cap-Vert, Afrique de l’Ouest)},
     author = {Moreira, Ana Karina Tavares},
     year = {2012},
     school = {Institut National des Langues et Civilisations Orientales},
     type = {{Ph.D.} dissertation}
-}",Fogo CV
+}",Fogo Cape Verdean
 Tobler1983,"Tobler, Alfred. 1987. Dicionário crioulo karipúna/português, português/crioulo
 karipúna. Sociedade Internacional da Linguística.","@book{Tobler1983,
 title = {The Grammar of Karipuna Creole},
@@ -588,7 +596,7 @@ Valdmanetal.1999,"Valdman, Albert, Thomas A. Klingler, Margaret M. Marshall & Ke
   address = {Bloomington},
   year      =  {1998}
 }",Louisiana
-Veiga1982,"Veiga, Manuel. 1982. Diskrison stutural di lingua kabuverdianu. Instituto Cabo Verdiano do Livro.",,Santo Antão CV
+Veiga1982,"Veiga, Manuel. 1982. Diskrison stutural di lingua kabuverdianu. Instituto Cabo Verdiano do Livro.",,Santo Antão Cape Verdean
 Wittmann1973,"Wittmann, Henri Gontran. 1973. The lexicostatistical classification of the
 French-based creole languages. In Isidore Dyen (ed.), Lexicostatistics in genetic linguistics: proceedings of the Yale Conference, 89–99. The Hague/Paris:
 Mouton.","@incollection{Wittmann1973,
