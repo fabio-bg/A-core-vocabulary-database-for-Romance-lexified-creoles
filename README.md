@@ -4,6 +4,9 @@ Welcome to this open-access comparative database containing over 6500 basic lexe
 # Contents:
 Besides the database file (Comparative database - Swadesh Lists.csv), we provide the supplementary materials for the thesis "A core vocabulary database for Romance lexified creoles (and what we can do with it)" (Granja 2026; https://studenttheses.uu.nl/items/75140c08-5e2d-4c44-b3af-2d7e3ff8e843). They are contained in the folders "Nexus files" and ".csv files".
 
+# Website:
+This database is now available as the website RomCreoleLex, temporarily hosted at: https://complete.huma-num.fr/RomCreoleLex/#home 
+
 # Browsing the database locally:
 The database is also available as a [CLDF](https://cldf.clld.org) Wordlist (folder `cldf/`), with a small web viewer in the style of the [CLLD](https://clld.org) apps (folder `web/`). The viewer has a map of the languages, a page for every language, concept and source, and a searchable table of all words.
 
@@ -38,6 +41,8 @@ Contents:
 **The thesis:** Granja, Fábio Barcellos. 2026. A core vocabulary database for Romance lexified creoles (and what we can do with it) [Master's thesis, Utrecht University]. https://studenttheses.uu.nl/items/75140c08-5e2d-4c44-b3af-2d7e3ff8e843
 
 # Latest updates:
+17/12/2026. Website creation and temporary hosting address (https://complete.huma-num.fr/RomCreoleLex/#home)
+
 01/12/2026. Added "Coordinates.csv" file, containing the locations where the sample languages are spoken; Added "Glottocodes.csv" file, containing the glottocodes for the sample languages
 
 24/09/2026. Increased sample size for Réunionese (144 → 194), Guinea-Bissau Creole (195-198) and Santo Antão Cape Verdean (201 → 203)
